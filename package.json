@@ -1,0 +1,17 @@
+{
+  "name": "zepp-steps-api",
+  "version": "1.0.0",
+  "description": "Zepp Life (Mi Fit) steps modification API - Self-hosted solution",
+  "main": "api/update-steps.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
